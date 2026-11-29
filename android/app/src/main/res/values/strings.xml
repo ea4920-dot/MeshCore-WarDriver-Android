@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MeshCore WarDriver</string>
+    <string name="title_activity_main">MeshCore WarDriver</string>
+    <string name="package_name">uk.deadpedal.meshcorewardriver</string>
+    <string name="custom_url_scheme">uk.deadpedal.meshcorewardriver</string>
+</resources>
